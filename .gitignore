@@ -1,0 +1,7 @@
+.sync/
+.env
+.env.*
+*.git/
+*.log
+.DS_Store
+__pycache__/
