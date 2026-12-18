@@ -2,6 +2,19 @@
 
 Sync personal GitHub and GitLab repositories in both directions with one Bash script. GitSync discovers new projects and copies commits, branches, tags, profile READMEs, descriptions, published releases and supported assets.
 
+```text
+   GitHub                 GitSync                 GitLab
+  ┌──────────┐           ┌──────────┐           ┌──────────┐
+  │          │           │          │           │          │
+  │  Repos   │ ◄───────► │ Compare  │ ◄───────► │  Repos   │
+  │  Commits │ ◄───────► │  Detect  │ ◄───────► │  Commits │
+  │  Tags    │ ◄───────► │   Sync   │ ◄───────► │  Tags    │
+  │  Releases│ ◄───────► │          │ ◄───────► │  Releases│
+  │          │           │          │           │          │
+  └──────────┘           └────┬─────┘           └──────────┘
+                              │
+```
+
 ## Why I built GitSync
 
 When GitHub suspended my account, I lost access to my repositories. GitHub never told me which repo or commit triggered the suspension. I built GitSync so I could keep a copy of my work on GitLab and keep coding if it ever happens again.
